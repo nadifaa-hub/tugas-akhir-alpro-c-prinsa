@@ -140,17 +140,15 @@ Pilih menu keluar untuk mengakhiri program dan menyimpan data.
 
 Berikut merupakan kumpulan dokumen pendukung proyek:
 
-File Usulan Masalah: \[Masukkan link\]
+rancangan : https://github.com/nadifaa-hub/tugas-akhir-alpro-c-prinsa/blob/main/docs/rancangan.md
+usulan masalah : https://github.com/nadifaa-hub/tugas-akhir-alpro-c-prinsa/blob/main/docs/usulan-masalah.md
+catatan proses : https://github.com/nadifaa-hub/tugas-akhir-alpro-c-prinsa/blob/main/docs/catatan-proses.md
+laporan : https://github.com/nadifaa-hub/tugas-akhir-alpro-c-prinsa/blob/main/docs/laporan.md
+penggunaan ai : https://github.com/nadifaa-hub/tugas-akhir-alpro-c-prinsa/blob/main/docs/penggunaan-ai.md
+pengujian : https://github.com/nadifaa-hub/tugas-akhir-alpro-c-prinsa/blob/main/docs/pengujian.md
+tugas akhir : https://github.com/nadifaa-hub/tugas-akhir-alpro-c-prinsa/blob/main/docs/tugas-akhir-individu-algoritma-c.md
 
-File Rancangan dan Progres: \[Masukkan link\]
-
-Laporan Pengujian: \[Masukkan link\]
-
-Catatan Proses Pengerjaan: \[Masukkan link\]
-
-Pernyataan Penggunaan AI: \[Masukkan link\]
-
-Link Repository Utama: \[Masukkan link repository\]
+link tugas akhir overall : https://github.com/nadifaa-hub/tugas-akhir-alpro-c-prinsa
 
 ## 6. Link Video Presentasi
 
