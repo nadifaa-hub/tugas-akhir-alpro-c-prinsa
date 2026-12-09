@@ -155,7 +155,9 @@ link tugas akhir overall : https://github.com/nadifaa-hub/tugas-akhir-alpro-c-pr
 Video presentasi berisi penjelasan mengenai tujuan program, cara kerja,
 fitur-fitur, serta demonstrasi penggunaan Program Pencatat Tontonan.
 
-Link Video Presentasi: \[Masukkan link video\]
+Link Video Presentasi: 
+1. https://drive.google.com/drive/folders/1aUVEA6Q9WMLUui0FOhfkq8JaWovQSSoz?usp=drive_link
+2. https://www.instagram.com/reel/Dgu5yVwpqk0/?lqvp=emNvNGh4eWFkajkz
 
 ## 7. Keterbatasan Program dan Sumber Pustaka/Kode
 
