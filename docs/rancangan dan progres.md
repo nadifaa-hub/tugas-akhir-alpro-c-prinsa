@@ -1,42 +1,35 @@
-# Rancangan Program: Pencatat Daftar Tonton / Baca
+# RANCANGAN DAN PROGRES PROGRAM
+## Program Pencatat Tontonan
 
-## 1. Gambaran Program
-Program sederhana berbahasa C untuk mencatat film, series, dan buku. Setiap pengguna memasukkan nama dan punya daftarnya sendiri.
+### 1. Pseudocode
+1. Memulai program.
+2. Memasukkan nama pengguna.
+3. Menampilkan menu utama.
+4. Memilih fitur yang tersedia.
+5. Menjalankan fitur sesuai pilihan pengguna.
+6. Menyimpan data ke dalam file.
+7. Mengulangi menu hingga pengguna memilih keluar.
+8. Mengakhiri program.
 
-## 2. Data yang Disimpan
+### 2. Rancangan Struct
+Program menggunakan `struct Data` untuk menyimpan informasi, yaitu ID, nama pemilik, judul, jenis, total durasi/episode/halaman, progres, dan prioritas.
 
-| Data | Keterangan |
-|---|---|
-| id | Nomor data |
-| pemilik | Nama pengguna |
-| judul | Judul film, series, atau buku |
-| jenis | 1 = Film, 2 = Series, 3 = Buku |
-| total | Total menit, episode, atau halaman |
-| progres | Yang sudah ditonton atau dibaca |
-| prioritas | 1 sampai 5 (5 paling penting) |
+### 3. Daftar Fungsi
+- `bacaNama()` : memeriksa nama pengguna.
+- `bacaJudul()` : memeriksa judul.
+- `tambahSatuData()` : menambahkan data.
+- `tampilkanData()` : menampilkan daftar data.
+- `ubahProgres()` : memperbarui progres.
+- `urutkanData()` : mengurutkan berdasarkan prioritas.
+- `cariData()` : mencari judul.
+- `rekapData()` : menampilkan ringkasan data.
+- `simpanDataFile()` : menyimpan data.
+- `bacaDataFile()` : membaca data dari file.
 
-Data disimpan dalam *array of struct* (maksimal 50), dengan 5 data contoh di awal.
+### 4. Kode Nonfinal yang Dapat Dijalankan
+Pada tahap awal, program telah dapat menerima input judul dan progres, menyimpan data sementara menggunakan `struct`, serta menampilkan kembali data yang telah dimasukkan. Selanjutnya, program dikembangkan dengan menambahkan fitur pencarian, pengurutan, dan penyimpanan data ke dalam file.
 
-## 3. Fitur
-1. Tambah data
-2. Tampilkan data
-3. Update progres
-4. Urutkan berdasarkan prioritas (*selection sort*, karena mudah dipahami)
-5. Cari berdasarkan judul (*linear search*, karena data tidak perlu urut)
-6. Rekap status (Belum Mulai, Berjalan, Selesai) dan saran judul yang dilanjutkan
-7. Ganti pengguna
-0. Keluar
+### 5. Kendala dan Upaya Perbaikan
+**Kendala:** beberapa fitur terkadang tidak berjalan sesuai yang diinginkan
 
-## 4. Fungsi
-- `tambahData`
-- `tampilkanData`
-- `updateProgres`
-- `urutkanData`
-- `cariData`
-- `tampilkanRekap`
-
-## 5. Validasi
-- Pilihan menu atau angka yang salah harus diisi ulang.
-- Nama dan judul tidak boleh kosong.
-- Data tidak bisa ditambah jika sudah penuh.
-- Muncul pesan jika data kosong atau tidak ditemukan.
+**Upaya perbaikan:** Memeriksa kembali fungsi validasi dan proses pembacaan input, serta kode utama agar program dapat mengenali membaca program dengan benar.
