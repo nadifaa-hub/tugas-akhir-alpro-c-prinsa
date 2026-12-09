@@ -2,7 +2,8 @@
 
 ## 1. Identitas Proyek
 
-Judul Proyek: Program Pencatat Tontonan dan Bacaan Nama: Prinsa Nadifa
+Judul Proyek: Program Pencatat Tontonan dan Bacaan
+Nama: Prinsa Nadifa
 Alma As Shofi Kelas: MKB 1A
 
 ## 2. Ringkasan Proyek
