@@ -1,284 +1,192 @@
-# TUGAS AKHIR INDIVIDU
+# Tugas Akhir Individu
 
-**Mata kuliah:** Algoritma dan Pemrograman C\
-**Bentuk tugas:** Proyek individu, program terminal, dan video maksimal
-3 menit\
-**Pengumpulan:** Link repositori GitHub yang dikumpulkan melalui form
-pengumpulan yang akan diumumkan lebih lanjut\
-**Deadline:** 9 Desember 2026, pukul 23:59 WIB (tidak diperbolehkan ada
-proses upload file ke repositori GitHub melebihi deadline tersebut)
+## 1. Identitas Proyek
 
-## 1. Deskripsi dan Tujuan Tugas
+Judul Proyek: Program Pencatat Tontonan dan Bacaan Nama: Prinsa Nadifa
+Alma As Shofi Kelas: MKB 1A
 
-Temukan satu masalah sederhana yang Anda alami atau amati. Analisis
-masalah tersebut, kemudian buat program berbasis terminal menggunakan
-bahasa C untuk membantu menyelesaikan sebagian masalahnya. Topik tidak
-ditentukan oleh dosen; standar kompetensi dan penilaian berlaku sama
-untuk semua mahasiswa.
+## 2. Ringkasan Proyek
 
-Masalah apa yang Anda temui, siapa yang mengalaminya, dan bagaimana
-program C yang dibuat dapat membantu menyelesaikannya?
+### A. Ringkasan Masalah
 
-Tujuan tugas: - Mengubah masalah sehari-hari menjadi kebutuhan program
-dan algoritma. - Menerapkan dasar pemrograman, fungsi, array, struct,
-sorting, dan searching secara terintegrasi. - Menguji hasil program,
-mendokumentasikan proses, dan menjelaskan hasilnya.
+Banyak orang memiliki daftar film, series, atau buku yang ingin ditonton
+atau dibaca. Namun, terkadang mereka lupa judul, progres terakhir, atau
+menentukan mana yang harus diselesaikan terlebih dahulu.
 
-## 2. Pemilihan dan Analisis Masalah
+### B. Calon Pengguna
 
-Pilih masalah dengan cakupan kecil, calon pengguna yang jelas, dan
-kebutuhan mengolah sekumpulan data. Program bukan sekadar satu
-perhitungan atau kumpulan menu tanpa tujuan. Sorting dan searching harus
-memiliki manfaat yang masuk akal bagi penggunanya.
+Program ini ditujukan untuk mahasiswa dan masyarakat umum yang ingin
+mencatat serta mengelola daftar tontonan atau bacaan mereka.
 
-  -----------------------------------------------------------------------
-  Unsur analisis                      Yang harus dijelaskan
-  ----------------------------------- -----------------------------------
-  Konteks dan pengguna                Di mana masalah terjadi dan siapa
-                                      yang mengalaminya?
+### C. Solusi
 
-  Masalah dan cara saat ini           Kesulitan apa yang terjadi dan
-                                      bagaimana selama ini ditangani?
+Program Pencatat Tontonan dibuat menggunakan bahasa C untuk membantu
+pengguna menyimpan daftar tontonan dan bacaan, melihat progres, mencari
+judul, mengurutkan prioritas, serta melihat rekap data.
 
-  Bukti tahap *empathize*             Satu catatan pengalaman/pengamatan
-                                      atau ringkasan percakapan dengan
-                                      calon pengguna.
+### D. Batasan Program
 
-  Solusi dan manfaat                  Bagian masalah yang dibantu program
-                                      dan informasi yang dihasilkan.
+Program dijalankan melalui terminal atau command prompt.
 
-  Batasan                             Hal yang tidak ditangani agar
-                                      proyek tetap realistis.
-  -----------------------------------------------------------------------
+Kapasitas penyimpanan maksimal 50 data.
 
-Gunakan data contoh atau data yang telah dianonimkan. Bukti *empathize*
-tidak harus memuat foto, identitas orang, atau dokumen pribadi. Topik
-boleh mirip (bukan sama persis) dengan mahasiswa lain, tetapi analisis,
-implementasi, pengujian, dan penjelasan harus merupakan hasil pekerjaan
-sendiri.
+Data yang dapat dicatat hanya film, series, dan buku.
 
-## 3. Persyaratan Teknis Program
+Program belum memiliki tampilan grafis.
 
-  -----------------------------------------------------------------------
-  Komponen                            Ketentuan minimum
-  ----------------------------------- -----------------------------------
-  Platform                            Bahasa C; berjalan melalui
-                                      terminal; tidak memerlukan GUI,
-                                      internet, atau basis data.
+Pencarian judul masih menggunakan pencocokan teks yang sama persis.
 
-  Konsep dasar                        Input-output, variabel, operator,
-                                      percabangan, dan perulangan
-                                      digunakan sesuai kebutuhan.
+Program belum memiliki fitur menghapus data.
 
-  Fungsi                              Minimal 4 fungsi buatan sendiri di
-                                      luar `main` dengan pembagian
-                                      tanggung jawab yang jelas.
+## 3. Daftar Fitur dan Pemetaan Konsep
 
-  Penyimpanan data                    Gunakan array of struct jika
-                                      diperlukan. Atribut struct sesuai
-                                      dengan entitas masalah.
+  Fitur                 Fungsi yang Digunakan   Konsep Pemrograman
+  --------------------- ----------------------- -------------------------
+  Input nama pengguna   bacaNama()              Fungsi dan validasi
+  Tambah data           tambahSatuData()        Fungsi, array of struct
+  Lihat data            tampilkanData()         Fungsi dan perulangan
+  Ubah progres          ubahProgres()           Fungsi dan percabangan
+  Urutkan prioritas     urutkanData()           Bubble Sort
+  Cari judul            cariData()              Linear Search
+  Rekap data            rekapData()             Fungsi dan percabangan
+  Simpan data           simpanDataFile()        Pengolahan file
+  Baca data             bacaDataFile()          Pengolahan file
 
-  Kapasitas dan contoh                Kapasitas minimal 20 data; sediakan
-                                      minimal 5 data contoh untuk
-                                      demonstrasi.
+Pemetaan Konsep Pemrograman
 
-  Sorting                             Minimal satu kriteria pengurutan
-                                      yang relevan; implementasikan
-                                      algoritmanya sendiri.
+### A. Fungsi
 
-  Searching                           Minimal satu kriteria pencarian
-                                      yang relevan; implementasikan
-                                      algoritmanya sendiri.
+Fungsi digunakan untuk membagi program menjadi beberapa bagian agar
+lebih mudah dibuat dan dipahami. Contohnya adalah tambahSatuData(),
+tampilkanData(), dan ubahProgres().
 
-  Validasi                            Tangani pilihan menu salah, data
-                                      kosong, kapasitas penuh, dan nilai
-                                      di luar rentang yang relevan.
+Lokasi: Fungsi-fungsi tersebut berada di dalam file utama program C.
 
-  Pengoperasian                       Menu berulang sehingga beberapa
-                                      fitur dapat dijalankan sampai
-                                      pengguna memilih keluar.
-  -----------------------------------------------------------------------
+### B. Array of Struct
 
-Fitur minimum: - Tambah data. - Tampilkan data. - Pengolahan data yang
-bermakna. - Pengurutan. - Pencarian. - Keluar program.
+Program menggunakan struct Data untuk menyimpan informasi seperti ID,
+nama pengguna, judul, jenis tontonan, jumlah durasi atau halaman,
+progres, dan prioritas.
 
-Pengolahan data yang bermakna dapat berupa rekap/laporan, perhitungan
-status, perhitungan statistik, prioritas, atau ringkasan yang relevan;
-bukan hanya menyimpan dan menampilkan kembali input.
+Array of struct digunakan untuk menyimpan banyak data dengan kapasitas
+maksimal 50.
 
-Jangan menggunakan fungsi pengurutan/pencarian siap pakai untuk
-menggantikan implementasi wajib. Pilihan algoritma harus dapat
-dijelaskan. Jika memakai *binary search*, data harus diurutkan
-berdasarkan kunci yang sesuai terlebih dahulu.
+Lokasi:
 
-Edit/hapus data dan penyimpanan file bersifat opsional. Fitur tambahan
-bukan syarat memperoleh nilai maksimal.
+struct Data
 
-## 4. Tahapan Pengerjaan
+struct Data data\[MAKS\];
 
-  -----------------------------------------------------------------------
-  Tahap                               Hasil yang tersedia di repositori
-  ----------------------------------- -----------------------------------
-  1 - Usulan masalah                  Maksimal 1 halaman: masalah,
-                                      pengguna, bukti konteks, solusi,
-                                      batasan, rencana data, sorting, dan
-                                      searching.
+### C. Sorting
 
-  2 - Rancangan dan progres           Pseudocode/flowchart, rancangan
-                                      struct, daftar fungsi, kode non
-                                      final yang bisa dijalankan, serta
-                                      satu kendala dan upaya
-                                      perbaikannya.
+Program menggunakan metode Bubble Sort untuk mengurutkan data
+berdasarkan prioritas, mulai dari prioritas tinggi hingga rendah.
 
-  3 - Hasil akhir                     Kode final, README, laporan,
-                                      pengujian, catatan proses,
-                                      pernyataan bantuan, dan tautan
-                                      video.
-  -----------------------------------------------------------------------
+Lokasi: Fungsi urutkanData().
 
-## 5. Ketentuan Repositori dan Pengumpulan
+### D. Searching
 
--   Buat repositori publik milik akun GitHub sendiri, misalnya
-    `tugas-akhir-alprog-c-nama`. Tidak perlu memasukkan NIM ke nama
-    repositori publik.
--   Unggah semua hasil akhir yang diminta (bukan mengunggah ZIP/RAR).
--   `README.md` menjadi halaman masuk utama: tuliskan nama lengkap +
-    kelas, deskripsi masalah dan solusi, cara menjalankan program, dan
-    link video (YouTube/IG/Google Drive).
--   Gunakan data simulasi/anonim untuk seluruh contoh dan demonstrasi.
-    Jangan mengunggah dokumen orang lain tanpa izin.
--   Pastikan repositori dan link video dapat diakses dosen tanpa
-    permintaan izin. Tes/cek terlebih dahulu sebelum mengumpulkan.
--   File-file yang diunggah ke repositori melampaui deadline yang
-    diberikan tidak akan dinilai.
+Program menggunakan metode Linear Search untuk mencari judul berdasarkan
+data milik pengguna yang sedang aktif.
 
-### Struktur yang digunakan
+Lokasi: Fungsi cariData().
 
-``` text
-tugas-akhir-alprog-c/
-├── README.md
-├── src/
-│   └── main.c
-├── docs/
-│   ├── usulan-masalah.md
-│   ├── rancangan.md
-│   ├── laporan.md
-│   ├── pengujian.md
-│   ├── catatan-proses.md
-│   └── penggunaan-ai.md
-├── data/
-│   └── contoh-data.txt    (opsional)
-└── .gitignore             (opsional)
-```
+## 4. Compiler dan Lingkungan Pengujian
 
-Kode boleh terdiri dari beberapa berkas `.c`. Dokumentasi dapat memakai
-PDF sebagai pengganti Markdown. Jangan mengunggah file executable,
-folder build, atau file yang tidak diperlukan.
+Lingkungan yang digunakan:
 
-### Isi Minimum README.md
+Bahasa pemrograman: C
 
--   Judul proyek dan nama + kelas.
--   Ringkasan masalah, calon pengguna, solusi, dan batasan.
--   Daftar fitur dan pemetaan konsep: fungsi, array of struct, sorting,
-    dan searching beserta lokasi fungsi/berkasnya.
--   Compiler/lingkungan pengujian, perintah kompilasi, cara menjalankan,
-    dan contoh penggunaan.
--   Link file repo untuk file usulan, rancangan, laporan, pengujian,
-    catatan proses, dan pernyataan AI.
--   Link video presentasi.
--   Keterbatasan program dan sumber pustaka/kode yang digunakan.
+Editor: Visual Studio Code
 
-## 6. Pengujian dan Dokumentasi
+Sistem operasi: Windows
 
-Laporan akhir maksimal setara 4 halaman di luar lampiran; boleh
-berbentuk Markdown atau PDF. Isinya: analisis masalah, bukti
-*empathize*, solusi dan batasan, algoritma, rancangan data, pembagian
-fungsi, penjelasan pemilihan algoritma sorting/searching, serta batasan.
+Compiler: GCC (jika compiler yang digunakan adalah GCC)
 
-Sediakan minimal 6 kasus uji dengan masukan yang jelas dan hasilnya: -
-Alur normal dengan masukan valid. - Kondisi belum ada data. - Pencarian
-dengan data ditemukan. - Pencarian dengan data tidak ditemukan. -
-Pengurutan dari urutan awal yang belum teratur. - Tambahkan pengujian
-lain bila diperlukan untuk membuktikan proses validasi tersedia.
+Perintah kompilasi:
 
-Format tabel pengujian:
+gcc nama_file.c -o program
 
-  ------------------------------------------------------------------------
-  No.         Skenario /  Hasil        Hasil       Status      Catatan
-              input       diharapkan   aktual                  
-  ----------- ----------- ------------ ----------- ----------- -----------
-  1           \[Isi\]     \[Isi\]      \[Isi\]     Berhasil /  
-                                                   belum       
+Ganti nama_file.c dengan nama file program yang digunakan.
 
-  ------------------------------------------------------------------------
+Cara menjalankan program:
 
-Jika ada kegagalan, tuliskan dengan jujur beserta dugaan penyebabnya.
+.`\program`{=tex}
 
-Catatan proses memuat minimal 3 entri dari tahap berbeda: tanggal/tahap,
-pekerjaan yang dilakukan, kendala atau keputusan, serta perubahan yang
-dibuat. Sertakan cuplikan sebelum/sesudah bila membantu; tidak perlu
-mendokumentasikan setiap aktivitas.
+Perintah tersebut digunakan melalui terminal VS Code pada Windows.
 
-## 7. Penggunaan AI dan Sumber Lain
+Contoh Penggunaan
 
-AI boleh digunakan untuk membantu belajar, misalnya menjelaskan konsep,
-memahami pesan kesalahan (*error*), membahas rancangan, atau memberi
-masukan terhadap kode sendiri. AI tidak boleh menggantikan keseluruhan
-proses analisis, implementasi, dan pemahaman mahasiswa.
+Jalankan program melalui terminal.
 
-Ketentuan: - Tidak diperbolehkan mengumpulkan program utuh buatan
-AI/pihak lain sebagai karya mandiri atau menyerahkan kode yang tidak
-dapat dijelaskan. - Tidak diperbolehkan menyalin pekerjaan mahasiswa
-lain lalu hanya mengganti judul, nama variabel, atau tampilan. -
-Cantumkan sumber kode/pustaka lain dan bagian yang digunakan. Laporkan
-penggunaan bantuan AI secara jujur; pelaporan tidak otomatis mengurangi
-nilai. - Jika menggunakan AI, sertakan maksimal 3 interaksi paling
-berpengaruh: pertanyaan/perintah (*prompt*), ringkasan keluaran, bagian
-yang diterima/diubah/ditolak, serta cara memeriksa hasilnya.
+Masukkan nama pengguna.
 
-Isi file `docs/penggunaan-ai.md` dengan pernyataan:
+Pilih menu tambah data.
 
-> "Saya menggunakan/tidak menggunakan AI dalam tugas ini. Bantuan yang
-> saya peroleh adalah ...; bagian yang terpengaruh adalah ...;
-> kontribusi saya adalah ...; dan cara saya memeriksa hasilnya adalah
-> ...."
+Masukkan judul film, series, atau buku.
 
-Jika tidak menggunakan AI, cukup nyatakan demikian dan tuliskan sumber
-belajar lain yang digunakan.
+Pilih jenis data, masukkan jumlah durasi atau halaman, progres, dan
+prioritas.
 
-## 8. Video Presentasi: Maksimal 3 Menit
+Gunakan menu lihat data untuk menampilkan data yang sudah dimasukkan.
 
-Buat video bergaya konten edukasi media sosial: singkat, langsung ke
-inti, dan mudah dipahami. Tidak wajib diunggah ke media sosial. Gunakan
-narasi suara sendiri; wajah wajib tampil saat presentasi. Rekaman layar
-dengan penjelasan yang mudah dipahami.
+Gunakan menu lainnya untuk mengubah progres, mencari judul, mengurutkan
+prioritas, atau melihat rekap.
 
-  -----------------------------------------------------------------------
-  Durasi panduan                      Isi
-  ----------------------------------- -----------------------------------
-  0:00 - 0:25                         Masalah, calon pengguna, dan alasan
-                                      pemilihan.
+Pilih menu keluar untuk mengakhiri program dan menyimpan data.
 
-  0:25 - 1:20                         Demo alur utama, hasil pengolahan,
-                                      sorting, dan searching.
+## 5. Link File Repository
 
-  1:20 - 2:20                         Potongan kode inti: hubungan
-                                      struct, array, fungsi, dan cara
-                                      kerja algoritma yang dipilih.
+Berikut merupakan kumpulan dokumen pendukung proyek:
 
-  2:20 - 3:00                         Satu kendala yang dihadapi selama
-                                      pengembangan project dan
-                                      penyelesaiannya.
-  -----------------------------------------------------------------------
+File Usulan Masalah: \[Masukkan link\]
 
-Tampilan terminal dan kode harus terbaca. Jangan hanya membaca laporan
-atau menampilkan slide tanpa demo. Tidak perlu menjelaskan setiap baris
-kode. Efek visual, kamera, musik, dan kerumitan editing video tidak
-dinilai.
+File Rancangan dan Progres: \[Masukkan link\]
 
-Simpan video di layanan video/penyimpanan yang dapat ditonton melalui
-tautan tanpa persetujuan akses, kemudian letakkan tautannya di README.
-Video boleh berstatus *unlisted* (di YouTube).
+Laporan Pengujian: \[Masukkan link\]
 
-GitHub memblokir file di atas 100 MB, karena itu video bukan diunggah ke
-GitHub. Hanya sertakan linknya saja.
+Catatan Proses Pengerjaan: \[Masukkan link\]
+
+Pernyataan Penggunaan AI: \[Masukkan link\]
+
+Link Repository Utama: \[Masukkan link repository\]
+
+## 6. Link Video Presentasi
+
+Video presentasi berisi penjelasan mengenai tujuan program, cara kerja,
+fitur-fitur, serta demonstrasi penggunaan Program Pencatat Tontonan.
+
+Link Video Presentasi: \[Masukkan link video\]
+
+## 7. Keterbatasan Program dan Sumber Pustaka/Kode
+
+### A. Keterbatasan Program
+
+Program ini masih memiliki beberapa keterbatasan, yaitu:
+
+Hanya dapat dijalankan melalui terminal.
+
+Kapasitas penyimpanan dibatasi maksimal 50 data.
+
+Belum tersedia fitur untuk menghapus data.
+
+Pencarian judul harus menggunakan tulisan yang sama persis.
+
+Belum menggunakan database, sehingga penyimpanan masih menggunakan file
+teks (data_tontonan.txt).
+
+### B. Sumber Pustaka dan Kode
+
+Dalam pembuatan program ini, sumber yang digunakan meliputi:
+
+Materi pembelajaran algoritma dan pemrograman bahasa C.
+
+Referensi penggunaan bahasa C, seperti stdio.h dan string.h.
+
+Dokumentasi dan contoh penggunaan fungsi dasar bahasa C.
+
+AI sebagai alat bantu untuk mencari ide, memahami konsep, memberikan
+contoh kode, dan membantu menemukan kesalahan program.
+
+Kode program dikembangkan dan disesuaikan kembali berdasarkan kebutuhan
+proyek, kemudian diuji menggunakan Visual Studio Code.
